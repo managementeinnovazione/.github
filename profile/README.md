@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="mi-logo-scuro.png">
-  <img alt="M&I · Management & Innovazione" src="mi-logo.png" width="320">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/managementeinnovazione/.github/main/profile/mi-logo-scuro.png">
+  <img alt="M&I · Management & Innovazione" src="https://raw.githubusercontent.com/managementeinnovazione/.github/main/profile/mi-logo.png" width="320">
 </picture>
 
 ### Software nato dal lavoro di tutti i giorni
